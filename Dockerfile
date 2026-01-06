@@ -11,4 +11,4 @@ COPY . .
 RUN chmod +x mvnw && ./mvnw clean install -DskipTests
 
 # 5. Uygulamayı çalıştır
-ENTRYPOINT ["java", "-jar", "target/*.jar"]
+ENTRYPOINT ["sh", "-c", "java -jar target/eureka-0.0.1-SNAPSHOT.jar"]
